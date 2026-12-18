@@ -1,30 +1,30 @@
 class Umpio < Formula
   desc "Create and manage supply-chain-safe dev sandboxes"
   homepage "https://github.com/umpio/umpio"
-  version "0.9.2"
+  version "0.9.3"
   license "MIT"
 
   on_macos do
     # Desktop notifications under umpio's own name; osascript's come from Script Editor.
     depends_on "terminal-notifier"
     on_arm do
-      url "https://github.com/umpio/umpio/releases/download/v0.9.2/umpio-0.9.2-aarch64-apple-darwin.tar.gz"
-      sha256 "911a5eb8ebb6db448a92d10b8f52357903230f380e341a8f2b681df042c1a5c2"
+      url "https://github.com/umpio/umpio/releases/download/v0.9.3/umpio-0.9.3-aarch64-apple-darwin.tar.gz"
+      sha256 "9cbbce9be7544ab1d29f55fc972ab36a6cd9836a4b1ad701f2753e8e6b0b9163"
     end
     on_intel do
-      url "https://github.com/umpio/umpio/releases/download/v0.9.2/umpio-0.9.2-x86_64-apple-darwin.tar.gz"
-      sha256 "372dcbef99cf1517ec7338f9dc8e914e6096b2957d618c72c12b92e8cc03dd50"
+      url "https://github.com/umpio/umpio/releases/download/v0.9.3/umpio-0.9.3-x86_64-apple-darwin.tar.gz"
+      sha256 "d29d21dd2dfdaaa07f525d25162376bcfbfc23d315294792a911ce2e8597ad9a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/umpio/umpio/releases/download/v0.9.2/umpio-0.9.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5b64a256714d55525d719e385ae866dda2af9661dc498a19b6c965d7711ccd58"
+      url "https://github.com/umpio/umpio/releases/download/v0.9.3/umpio-0.9.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f15d1172c321412efe1dc9019db4480117ce20b4c2ba9fc5bfda6959facf096d"
     end
     on_intel do
-      url "https://github.com/umpio/umpio/releases/download/v0.9.2/umpio-0.9.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c5629c44f2960b140ffb4764a6e1318891d3e2f4ae1b140309b03cd291eb33ee"
+      url "https://github.com/umpio/umpio/releases/download/v0.9.3/umpio-0.9.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "db38181f70facc7eed7afd0eee888dd50706af3219e81fa4dab25c2ea47669a6"
     end
   end
 
